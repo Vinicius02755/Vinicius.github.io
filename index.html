@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBr</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+     rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+</head>
+<body>
+    <h5 style="text-align: center;">CineBr</h5><br>
+    <p style="text-align: center;" class="h1">Bem vindo ao CineBr! Este é um site onde você encontra o melhor que o cinema nacional tem a oferecer.
+       Nesse blog você irá conhecer um pouco mais sobre os filmes brasileiros, suas histórias, seus elencos e muito mais. Você até pode 
+       assistir aos trailers dos filmes e se cadastrar para receber novidades sobre o mundo do cinema nacional. Aproveite a experiência
+       e boa diversão!
+    </p>
+
+    <div style="display: flex; justify-content: center;">
+        <img src="absolute_cinema.webp">
+    </div><br>
+<div class="container">
+  <form>
+    <h1>Cadastre-se</h1>
+<hr>
+ <p>
+  <label for="txtnomecompleto">Nome Completo</label><br>
+  <input type="text" name="NomeCompleto"
+         id="txtnomecompleto" required>
+ </p>
+ <p>
+  <label for="txtemail">E-mail</label><br>
+  <input type="email" name="Email"
+         id="txtemail" required>
+ </p>
+ <p>
+   <label for="txttelefone">Telefone</label><br>
+   <input type="tel" name="Telefone"
+          id="txttelefone" required>
+ </p>
+ <div>
+ <p>
+    <label for="txtsenha">Senha</label><br>
+    <input type="password" name="Senha"
+            id="txtsenha" required>
+        <span id="olho">👁</span>
+ </p>
+ </div>
+ <a href="menu.html" role="button">Enviar</a>
+  </form>
+</div>
+<style>
+ h5 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    margin-top: 20px;
+    color: #c01414;
+   }
+p {
+    text-align: justify;
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3d3420;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+a:hover {
+    background-color: #221c10;
+}
+form {
+   border: 2px solid #333; 
+   padding: 20px;          
+   border-radius: 8px;    
+  }
+img {
+    margin-top: 100px;
+    margin-left: 10px;
+    width: 30%;
+    max-width: 100%;
+    margin-right: 10px;
+    height: auto;
+    object-fit: fill;
+}
+.container {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 50vh;         
+  }
+  body {
+            background-color: #241d1d;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+</style>
+    <footer>
+        <p>© 2026 CineBr. Todos os direitos reservados.</p>
+    </footer>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="senha.js"></script>
+</body>
+</html>

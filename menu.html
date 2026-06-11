@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBr</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+     rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg ">
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Sair</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="ajuda.html">Ajuda</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="mais_assistidos.html">Mais assistidos</a>
+        </li>
+      </ul>
+  </div>
+</nav>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    <div class="col">
+        <div class="card">
+  <img src="CidadedeDeus.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h3 class="card-title">Cidade de Deus</h3>
+    <p class="card-text" style="text-align: left ;">O filme retrata o crescimento do crime organizado na Cidade de Deus,
+        uma favela que começou a ser construída nos anos 1960...</p>
+    <div class="rating">
+  <span class="star" data-value="1">★</span>
+  <span class="star" data-value="2">★</span>
+  <span class="star" data-value="3">★</span>
+  <span class="star" data-value="4">★</span>
+  <span class="star" data-value="5">★</span>
+</div>
+<p class="resultado">Sua avaliação: Nenhuma</p>
+    <a href="filme1.html" class="btn btn-dark">Ver detalhes</a>
+  </div>
+ </div>
+</div>
+<div class="col">
+        <div class="card">
+  <img src="Bacurau_(filme).jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h3 class="card-title">Bacurau</h3>
+    <p class="card-text" style="text-align: left ;">Num futuro próximo, Bacurau, uma pequena cidade brasileira no oeste de Pernambuco,
+        lamenta a perda de sua matriarca, Carmelita...</p>
+    <div class="rating">
+  <span class="star" data-value="1">★</span>
+  <span class="star" data-value="2">★</span>
+  <span class="star" data-value="3">★</span>
+  <span class="star" data-value="4">★</span>
+  <span class="star" data-value="5">★</span>
+</div>
+<p class="resultado">Sua avaliação: Nenhuma</p>
+    <a href="filme2.html" class="btn btn-dark">Ver detalhes</a>
+  </div>
+ </div>
+</div>
+<div class="col">
+        <div class="card">
+  <img src="Carandiru_filme.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h3 class="card-title">Carandiru</h3>
+    <p class="card-text" style="text-align: left ;">Médico sanitarista se oferece para realizar o trabalho de prevenção 
+            ao vírus HIV no Carandiru, maior presídio da América Latina, durante a década de 1990...</p>
+    <div class="rating">
+  <span class="star" data-value="1">★</span>
+  <span class="star" data-value="2">★</span>
+  <span class="star" data-value="3">★</span>
+  <span class="star" data-value="4">★</span>
+  <span class="star" data-value="5">★</span>
+</div>
+<p class="resultado">Sua avaliação: Nenhuma</p>
+    <a href="filme3.html" class="btn btn-dark">Ver detalhes</a>
+  </div>
+ </div>
+</div>
+ 
+
+     <style>
+        body {
+            background-color: #241d1d;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+        nav {
+    background: #3b2f2f !important;
+    padding: 10px !important;
+    max-width: 100% !important;
+}
+nav, ul {
+    display: flex !important;
+    justify-content: center !important;
+    
+    
+}
+ ul, li, a {
+    margin: 5px !important;
+    background: #3b2f2f !important;
+    text-decoration: none !important;
+    font-size: 18px !important;
+}
+nav, ul li a:hover {
+    color: #a0220b !important;
+}
+img {
+    margin-left: 10px ;
+    width: 90% !important;
+    max-width: 100% ;
+    margin-right: 10px ;
+    height: auto ;
+    object-fit: fill;
+}
+.card {
+  background-color: #251f1f !important;
+  width: 300px; 
+    max-width: 100%; 
+    height: auto; 
+    padding: 15px; 
+ }
+.card-title, .card-text {
+    color: #a0220b !important;
+}
+
+.rating {
+  font-size: 2rem; 
+  color: #ccc; 
+  cursor: pointer;
+}
+
+.rating .star {
+  transition: color 0.2s ease;
+}
+
+.rating .star:hover,
+.rating .star.hovered,
+.rating .star.selected {
+  color: #f1c40f; 
+}
+
+p.resultado {
+    color: #a0220b !important;
+    font-size: 1.2rem !important;
+}
+        </style>
+       
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="estrela.js"></script>
+</body>
+</html>
